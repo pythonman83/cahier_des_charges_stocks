@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Téléchargements — Cahier des charges &amp; Checklist</title>
+  <meta name="description" content="Page de téléchargement pour le cahier des charges et la checklist de recette du système de gestion des stocks." />
+
+  <!-- Fichier CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- (Optionnel) Icône d'onglet si tu as une image -->
+  <!-- <link rel="icon" href="images/icone.png" type="image/png" /> -->
+</head>
+<body>
+  <header class="hero" role="banner">
+    <div class="wrap">
+      <h1>📥 Téléchargements</h1>
+      <p>Récupérez ci-dessous le <strong>cahier des charges</strong> et la <strong>checklist de recette</strong> du projet.</p>
+    </div>
+  </header>
+
+  <main class="wrap" role="main">
+    <section class="grid" aria-label="Liste des documents à télécharger">
+      <!-- Carte : Cahier des charges -->
+      <article class="card">
+        <h2 class="card__title">Cahier des charges</h2>
+        <p class="card__meta">Format : PDF — contenu synthétique et exigences fonctionnelles</p>
+        <div class="card__actions">
+          <!-- Le lien download force l’enregistrement si même origine -->
+          <a class="btn btn-primary" href="cahier_des_charges.pdf" download>
+            ⬇️ Télécharger le PDF
+          </a>
+          <!-- Lien d’aperçu dans l’onglet -->
+          <a class="btn btn-ghost" href="cahier_des_charges.pdf" target="_blank" rel="noopener">
+            👁️ Aperçu
+          </a>
+        </div>
+      </article>
+
+      <!-- Carte : Checklist -->
+      <article class="card">
+        <h2 class="card__title">Checklist de recette</h2>
+        <p class="card__meta">Format : PDF — check-list imprimable de validation</p>
+        <div class="card__actions">
+          <a class="btn btn-primary" href="checkliste.pdf" download>
+            ⬇️ Télécharger le PDF
+          </a>
+          <a class="btn btn-ghost" href="checkliste.pdf" target="_blank" rel="noopener">
+            👁️ Aperçu
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <section class="help">
+      <details>
+        <summary>💡 Conseils pour réussir ce mini projet</summary>
+        <ul>
+          <li>1. Commencez par structurer le projet proprement 🗂️</li>
+          <li>2. Lisez attentivement le cahier des charges 📖</li>
+          <li>3. Utilisez la checklist pour valider chaque fonctionnalité ✅</li>
+          <li>4. Travaillez étape par étape ✨</li>
+          <li>5. Testez chaque fonctionnalité immédiatement 🧪</li>
+          <li>6. Soignez l'accessibilité et l'ergonomie 🎨</li>
+          <li>7. Maîtrisez le stockage local 💾</li>
+          <li>8. Demandez de l'aide si besoin 🤝</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap">
+      <small>© <span id="year"></span> — Gestion des stocks • Ressources stagiaires</small>
+    </div>
+  </footer>
+
+  <script>
+    // Affiche l'année courante dans le pied de page
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
